@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "7.7.0"
+  version: "7.8.0"
 
 package:
   name: chardet
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/chardet/chardet-${{ version }}.tar.gz
-  sha256: 0ba38a05201b0abf7570c12d8af45c30b2af835bd5cc52bfc7105082eda82c1e
+  sha256: 6151f924ce02ecd5309740338e8b20968dfdc275ddaa2aa7fc8541ef2c208935
   patches:
     # MSVC caps string literals below what mypyc's single-file mode emits
     # for the largest module; upstream's own Windows wheels apply the same
@@ -18,7 +18,7 @@ source:
       then: patches/0001-mypyc-msvc-compat.patch
 
 build:
-  number: 2
+  number: 0
   # Compiled per-platform builds plus one noarch fallback (built on
   # linux_64, de-prioritized via down_prioritize_variant) for platforms
   # and Python variants without a compiled build, per
