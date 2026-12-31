@@ -22,7 +22,7 @@ source:
         - patches/0002-avoid-folded-64k-bytes-literal.patch
 
 build:
-  number: 0
+  number: 1
   # Compiled per-platform builds plus one noarch fallback (built on
   # linux_64, de-prioritized via down_prioritize_variant) for platforms
   # and Python variants without a compiled build, per
